@@ -61,9 +61,9 @@
       box.textContent = window.wasWasntLanguage.text('error') + '\n' + message;
     }
     const config = {
-      dataUrl: 'Build/WebGLOctober01.data.9787015b7164.unityweb',
-      frameworkUrl: 'Build/WebGLOctober01.framework.js.ac44130c3f92.unityweb',
-      codeUrl: 'Build/WebGLOctober01.wasm.fb1cbe43e2c4.unityweb',
+      dataUrl: 'Build/WebGLDecember13.data.8d7f51b4a370.unityweb',
+      frameworkUrl: 'Build/WebGLDecember13.framework.js.48a4d93b0200.unityweb',
+      codeUrl: 'Build/WebGLDecember13.wasm.450144bdbb6b.unityweb',
       streamingAssetsUrl: 'StreamingAssets',
       companyName: "DefaultCompany",
       productName: "Was Wasn't",
@@ -74,7 +74,7 @@
       showBanner: (message, type) => { if (type === 'error') { const box = document.getElementById('error'); box.hidden = false; box.textContent = message; } else console.warn(message); }
     };
     const script = document.createElement('script');
-    script.src = 'Build/WebGLOctober01.loader.477d5c62fb1c.js';
+    script.src = 'Build/WebGLDecember13.loader.a5e53042d221.js';
     script.onerror = () => showError(window.wasWasntLanguage.text('filesError'));
     script.onload = () => createUnityInstance(canvas, config, value => {
       document.getElementById('progress').value = value;
